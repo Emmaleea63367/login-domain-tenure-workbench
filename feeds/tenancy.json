@@ -1,0 +1,62 @@
+[
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "institution",
+    "record": {
+      "tenant": "oldlab",
+      "domain": "team.optics.example",
+      "issuer": "id.oldlab.example",
+      "administrator": "old-admin"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "institution",
+    "record": {
+      "tenant": "newlab",
+      "domain": null,
+      "issuer": "id.newlab.example",
+      "administrator": "new-admin"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 1,
+    "seen": 1,
+    "kind": "claim",
+    "record": {
+      "claim": "d-old",
+      "tenant": "oldlab",
+      "domain": "team.optics.example",
+      "challenge": "old-84"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 19,
+    "seen": 19,
+    "kind": "release",
+    "record": {
+      "claim": "d-old",
+      "tenant": "oldlab",
+      "domain": "team.optics.example",
+      "administrator": "old-admin"
+    },
+    "cursor": 4
+  },
+  {
+    "at": 20,
+    "seen": 20,
+    "kind": "claim",
+    "record": {
+      "claim": "d-new",
+      "tenant": "newlab",
+      "domain": "team.optics.example",
+      "challenge": "new-16"
+    },
+    "cursor": 5
+  }
+]

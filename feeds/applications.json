@@ -1,0 +1,28 @@
+[
+  {
+    "at": 1,
+    "seen": 1,
+    "kind": "space",
+    "record": {
+      "tenant": "oldlab",
+      "resource": "draft-interferometer",
+      "subjects": [
+        "007"
+      ]
+    },
+    "cursor": 1
+  },
+  {
+    "at": 1,
+    "seen": 1,
+    "kind": "space",
+    "record": {
+      "tenant": "newlab",
+      "resource": "schedule-open-lab",
+      "subjects": [
+        "007"
+      ]
+    },
+    "cursor": 2
+  }
+]

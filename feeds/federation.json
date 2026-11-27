@@ -1,0 +1,52 @@
+[
+  {
+    "at": 8,
+    "seen": 8,
+    "kind": "return",
+    "record": {
+      "request": "old-fixed",
+      "issuer": "id.oldlab.example",
+      "subject": "007",
+      "audience": "optics-campus",
+      "recipient": "login.optics.example"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 15,
+    "seen": 15,
+    "kind": "departure",
+    "record": {
+      "request": "old-alias",
+      "tenant": "oldlab",
+      "domain": "team.optics.example"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 33,
+    "seen": 33,
+    "kind": "return",
+    "record": {
+      "request": "old-alias",
+      "issuer": "id.oldlab.example",
+      "subject": "007",
+      "audience": "optics-campus",
+      "recipient": "login.optics.example"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 48,
+    "seen": 48,
+    "kind": "return",
+    "record": {
+      "request": "new-alias",
+      "issuer": "id.newlab.example",
+      "subject": "007",
+      "audience": "optics-campus",
+      "recipient": "login.optics.example"
+    },
+    "cursor": 4
+  }
+]

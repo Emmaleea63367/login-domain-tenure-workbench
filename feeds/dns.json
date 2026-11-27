@@ -1,0 +1,67 @@
+[
+  {
+    "at": 3,
+    "seen": 3,
+    "kind": "text",
+    "record": {
+      "resolver": "east",
+      "domain": "team.optics.example",
+      "value": "old-84",
+      "sampled": 2,
+      "valid_until": 19
+    },
+    "cursor": 1
+  },
+  {
+    "at": 3,
+    "seen": 3,
+    "kind": "text",
+    "record": {
+      "resolver": "west",
+      "domain": "team.optics.example",
+      "value": "old-84",
+      "sampled": 2,
+      "valid_until": 19
+    },
+    "cursor": 2
+  },
+  {
+    "at": 22,
+    "seen": 22,
+    "kind": "text",
+    "record": {
+      "resolver": "west",
+      "domain": "team.optics.example",
+      "value": "old-84",
+      "sampled": 21,
+      "valid_until": 28
+    },
+    "cursor": 3
+  },
+  {
+    "at": 23,
+    "seen": 23,
+    "kind": "text",
+    "record": {
+      "resolver": "east",
+      "domain": "team.optics.example",
+      "value": "new-16",
+      "sampled": 22,
+      "valid_until": 45
+    },
+    "cursor": 4
+  },
+  {
+    "at": 30,
+    "seen": 30,
+    "kind": "text",
+    "record": {
+      "resolver": "west",
+      "domain": "team.optics.example",
+      "value": "new-16",
+      "sampled": 29,
+      "valid_until": 47
+    },
+    "cursor": 5
+  }
+]

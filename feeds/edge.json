@@ -1,0 +1,106 @@
+[
+  {
+    "at": 5,
+    "seen": 5,
+    "kind": "route",
+    "record": {
+      "edge": "rim-a",
+      "domain": "team.optics.example",
+      "claim": "d-old",
+      "route_generation": 1,
+      "state": "active"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 5,
+    "seen": 5,
+    "kind": "route",
+    "record": {
+      "edge": "rim-b",
+      "domain": "team.optics.example",
+      "claim": "d-old",
+      "route_generation": 1,
+      "state": "active"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 21,
+    "seen": 21,
+    "kind": "route",
+    "record": {
+      "edge": "rim-a",
+      "domain": "team.optics.example",
+      "claim": "d-old",
+      "route_generation": 2,
+      "state": "inactive"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 21,
+    "seen": 21,
+    "kind": "route",
+    "record": {
+      "edge": "rim-b",
+      "domain": "team.optics.example",
+      "claim": "d-old",
+      "route_generation": 2,
+      "state": "received"
+    },
+    "cursor": 4
+  },
+  {
+    "at": 26,
+    "seen": 34,
+    "kind": "route",
+    "record": {
+      "edge": "rim-b",
+      "domain": "team.optics.example",
+      "claim": "d-old",
+      "route_generation": 2,
+      "state": "inactive"
+    },
+    "cursor": 5
+  },
+  {
+    "at": 18,
+    "seen": 35,
+    "kind": "route",
+    "record": {
+      "edge": "rim-b",
+      "domain": "team.optics.example",
+      "claim": "d-old",
+      "route_generation": 1,
+      "state": "active"
+    },
+    "cursor": 6
+  },
+  {
+    "at": 40,
+    "seen": 40,
+    "kind": "route",
+    "record": {
+      "edge": "rim-a",
+      "domain": "team.optics.example",
+      "claim": "d-new",
+      "route_generation": 3,
+      "state": "active"
+    },
+    "cursor": 7
+  },
+  {
+    "at": 44,
+    "seen": 44,
+    "kind": "route",
+    "record": {
+      "edge": "rim-b",
+      "domain": "team.optics.example",
+      "claim": "d-new",
+      "route_generation": 3,
+      "state": "active"
+    },
+    "cursor": 8
+  }
+]
